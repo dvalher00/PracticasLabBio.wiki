@@ -1,4 +1,5 @@
-📚 Proyecto de Análisis de Tratamientos: Capturas de Insectos
+📚 **Proyecto de Análisis de Tratamientos: Capturas de Insectos**
+
 Índice
 [Descripción general](https://github.com/dvalher00/PracticasLabBio/wiki/_new#descripci%C3%B3n-general)
 
