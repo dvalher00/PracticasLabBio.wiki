@@ -1,4 +1,4 @@
-📚 **Proyecto de Análisis de Tratamientos: Capturas de Insectos**
+📚 **Prácticas del Laboartorio de Fitopatología: actividades 1 a 3**
 
 
 # Índice
