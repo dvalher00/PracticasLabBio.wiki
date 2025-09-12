@@ -2,11 +2,11 @@
 
 
 # Índice
-[Descripción general](https://github.com/dvalher00/PracticasLabBio/wiki/Requisitos)
+[Descripción general](https://github.com/dvalher00/PracticasLabBio/wiki/_new#descr)
 
 [Estructura de carpetas](https://github.com/dvalher00/PracticasLabBio/wiki/_new#estructura-de-carpetas)
 
-[Requisitos](https://github.com/dvalher00/PracticasLabBio/wiki/_new#requisitos)
+[Requisitos](https://github.com/dvalher00/PracticasLabBio/wiki/Requisitos)
 
 [Datos](https://github.com/dvalher00/PracticasLabBio/wiki/_new#datos)
 
