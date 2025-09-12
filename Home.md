@@ -1,4 +1,4 @@
-📚 **Prácticas del Laboratorio de Fitopatología: actividades 1 a 3**
+**Prácticas del Laboratorio de Fitopatología: actividades 1 a 3**
 
 
 # Índice
