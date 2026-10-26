@@ -1,0 +1,1 @@
+Prácticas externas de **David Valcárcel Herrera** · Laboratorio de Fitopatología, Universidad de Alicante · Julio de 2025 · [Web](https://dvalher00.github.io/PracticasLabBio/) · [Repositorio](https://github.com/dvalher00/PracticasLabBio)
